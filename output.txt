@@ -1,0 +1,56 @@
+MANDLA PUNEETH KUMAR
+Andhra Pradesh, India | 9391098736 | 24691a31j0@mits.ac.in
+GitHub: github.com/puneeth24-pk | LinkedIn: linkedin.com/in/puneeth-kumar-mandla-a03525326
+
+PROFESSIONAL SUMMARY
+AI-focused Computer Science undergraduate with strong foundations in Machine Learning, backend engineering, and scalable system design. Experienced in training and deploying machine learning models, designing RESTful APIs using FastAPI and Spring Boot, and building production-ready AI-powered web applications. Passionate about solving real-world problems through efficient system architecture, intelligent automation, and modern agentic AI systems.
+TECHNICAL SKILLS
+Programming: Python (OOP), Core Java, C
+Machine Learning: Supervised Learning, SVM, XGBoost, Deep Learning, Model Evaluation
+AI & Tools: Agentic AI, LangChain, Langfuse, OpenCV, MediaPipe, TensorFlow
+Libraries: NumPy, Pandas, Matplotlib, Seaborn
+Backend & Web: FastAPI, Spring Boot, REST APIs, React
+Database: MySQL, SQL
+Cloud & DevOps: AWS (Basics), Docker, Render
+Core CS: Data Structures & Algorithms, Operating Systems
+Platforms: Windows, Linux, macOS
+EDUCATION
+Bachelor of Technology – Computer Science & Engineering (Artificial Intelligence)
+Madanapalle Institute of Technology & Science, Andhra Pradesh
+2024 – 2028 | CGPA: 8.64 / 10.0
+PROJECTS
+LunaBook – AI Model Training Platform (Python, FastAPI, WebSockets, Docker)
+• Built a platform enabling remote machine learning model training without local setup.
+• Implemented Docker-based isolated execution for scalable backend processing.
+• Developed WebSocket-based real-time communication for experiments.
+• Live Demo: https://lunabookpractise.onrender.com/
+
+Credenza – Blockchain Certificate Verification (Python, OCR, Blockchain)
+• Developed OCR-based certificate validation system with tamper detection.
+• Generated cryptographic hashes stored on blockchain for secure verification.
+• Built backend APIs for automated certificate authenticity validation.
+
+AgroVision – Plant Disease Detection System (TensorFlow, OpenCV, FastAPI)
+• Trained deep learning model to classify plant diseases from leaf images.
+• Built backend APIs connecting farmers with nearby fertilizer vendors.
+• Implemented fertilizer recommendation and price comparison system.
+
+BeeBuzz – Multilingual AI Student Assistant (Python, NLP, FastAPI)
+• Developed AI chatbot for academic reminders and task management.
+• Implemented NLP-based multilingual conversational interaction.
+• Built backend scheduler for automated notifications.
+EXPERIENCE
+AI & Backend Developer | Academic & Independent Projects | 2024 – Present
+• Developed AI-powered applications integrating ML models with scalable backend systems.
+• Designed RESTful APIs and implemented secure model deployment pipelines.
+• Worked on end-to-end system architecture including database integration and containerized deployments.
+ACHIEVEMENTS
+• 1st Prize – DFesta National Symposium Project Expo (BeeBuzz)
+• Smart India Hackathon – Department Level Winner
+• HackFusion 3.0 – National Level Finalist
+• Participant – ImpactX 24-Hour Hackathon
+• Attendee – Singularity AI Summit (Xarpie)
+CERTIFICATIONS
+• Python Full Stack Development – Python Life
+• AWS Cloud Badge – Credly Verified
+• Data Science & Machine Learning – GeeksforGeeks
